@@ -1,0 +1,16 @@
+model,variety,decoding,WER_raw,CER_raw,WER_norm,CER_norm,n,ms_per_clip
+msa,msa,greedy,52.02,26.95,29.71,13.07,500,97.9
+msa,msa,beam 5,58.82,37.15,28.94,13.84,500,382.9
+msa_to_egyptian,egyptian,greedy,68.3,40.38,60.26,36.27,300,79.3
+msa_to_egyptian,egyptian,beam 5,82.56,58.45,74.0,52.23,300,642.0
+msa_to_levantine,levantine,greedy,76.38,54.49,68.49,49.96,300,105.3
+msa_to_levantine,levantine,beam 5,122.2,102.4,114.59,96.79,300,560.6
+msa,msa,greedy + no-repeat,51.34,22.82,29.07,10.27,500,79.0
+msa,msa,beam 5 + no-repeat,56.13,28.96,27.44,9.76,500,350.9
+msa,msa,"beam 5, no length norm",47.31,20.59,26.75,9.57,500,335.8
+msa_to_egyptian,egyptian,greedy + no-repeat,68.56,36.27,60.63,32.03,300,72.3
+msa_to_egyptian,egyptian,beam 5 + no-repeat,64.34,33.45,55.79,29.02,300,287.4
+msa_to_egyptian,egyptian,"beam 5, no length norm",63.35,33.65,54.74,29.27,300,330.9
+msa_to_levantine,levantine,greedy + no-repeat,73.32,43.36,65.65,38.07,300,71.7
+msa_to_levantine,levantine,beam 5 + no-repeat,73.76,43.78,65.2,37.94,300,297.7
+msa_to_levantine,levantine,"beam 5, no length norm",68.23,40.01,61.3,35.75,300,298.2

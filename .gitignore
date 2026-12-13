@@ -1,0 +1,14 @@
+# model weights and checkpoints live on the Hugging Face Hub, not in git
+models/
+checkpoints/
+*.safetensors
+*.bin
+*.pt
+# data
+asr_parquet/
+*.parquet
+nbest/
+# python / notebooks
+__pycache__/
+.ipynb_checkpoints/
+.env

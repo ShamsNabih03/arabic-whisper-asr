@@ -1,0 +1,15 @@
+# Training and evaluation notebooks (Kaggle, Python 3, PyTorch with CUDA)
+torch
+transformers>=4.40,<5.0
+datasets>=2.18,<4.0
+accelerate
+evaluate
+huggingface_hub
+pyarrow
+jiwer
+librosa
+soundfile
+audiomentations
+pandas
+matplotlib
+gradio

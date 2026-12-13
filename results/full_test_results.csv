@@ -1,0 +1,16 @@
+model,variety,WER_raw,CER_raw,WER_norm,CER_norm,n,minutes
+whisper-small,msa,61.85,26.67,41.46,16.33,10478,10.5
+whisper-small,egyptian,102.17,64.48,96.2,61.83,4433,8.9
+whisper-small,levantine,113.86,75.91,108.56,73.9,3562,7.6
+msa,msa,46.3,19.58,22.06,6.81,10478,12.3
+msa,egyptian,95.15,65.95,81.26,45.29,4433,7.9
+msa,levantine,94.05,67.99,78.31,48.58,3562,5.4
+msa_to_egyptian,msa,58.85,23.69,34.72,11.82,10478,10.6
+msa_to_egyptian,egyptian,68.54,39.94,60.7,36.13,4433,6.8
+msa_to_egyptian,levantine,84.19,52.5,77.21,47.99,3562,5.7
+msa_to_levantine,msa,57.87,23.74,33.54,11.91,10478,11.4
+msa_to_levantine,egyptian,81.35,49.57,74.95,45.07,4433,7.3
+msa_to_levantine,levantine,70.79,44.97,63.22,39.38,3562,4.7
+msa_to_pooled,msa,55.16,22.39,30.61,10.58,10478,11.2
+msa_to_pooled,egyptian,70.22,42.55,62.37,38.7,4433,7.2
+msa_to_pooled,levantine,73.0,46.81,65.25,41.63,3562,5.1

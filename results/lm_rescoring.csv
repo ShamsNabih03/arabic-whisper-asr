@@ -1,0 +1,7 @@
+model,variety,decoding,WER_raw,CER_raw,WER_norm,CER_norm,n
+msa,msa,beam 5,44.78,17.89,26.23,9.16,500
+msa,msa,beam 5 + LM (lambda=0),44.78,17.89,26.23,9.16,500
+msa_to_egyptian,egyptian,beam 5,64.47,34.3,55.82,29.51,500
+msa_to_egyptian,egyptian,beam 5 + LM (lambda=0),64.47,34.3,55.82,29.51,500
+msa_to_levantine,levantine,beam 5,68.13,41.48,60.11,36.62,500
+msa_to_levantine,levantine,beam 5 + LM (lambda=0),68.13,41.48,60.11,36.62,500

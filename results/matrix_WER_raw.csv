@@ -1,0 +1,6 @@
+model,msa,egyptian,levantine
+whisper-small,61.85,102.17,113.86
+msa,46.3,95.15,94.05
+msa_to_egyptian,58.85,68.54,84.19
+msa_to_levantine,57.87,81.35,70.79
+msa_to_pooled,55.16,70.22,73.0

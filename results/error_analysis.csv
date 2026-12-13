@@ -1,0 +1,9 @@
+model,variety,WER_norm,substitution_%,deletion_%,insertion_%,hallucination_utts_%,empty_output_%
+whisper-small,msa,41.46,33.58,3.26,4.62,0.19,0.0
+msa,msa,22.06,19.4,1.43,1.23,0.02,0.0
+whisper-small,egyptian,96.2,49.73,17.47,29.0,2.98,0.0
+msa_to_egyptian,egyptian,60.7,39.14,12.06,9.5,1.11,0.02
+msa_to_pooled,egyptian,62.37,40.87,12.09,9.41,1.15,0.07
+whisper-small,levantine,108.56,47.97,16.73,43.86,3.79,0.0
+msa_to_levantine,levantine,63.22,42.15,13.2,7.87,0.9,0.11
+msa_to_pooled,levantine,65.25,42.64,12.66,9.95,1.07,0.03
